@@ -174,7 +174,7 @@ const SELECTIVE_RESERVE_FLOOR = 2_000_000_000n; // 2 SOL minimum real reserve
 const REQUIRED_TRIPS = 20; // distinct round trips demanded by the rules
 const BUY_ORDER_BUDGET = 40; // lifetime cap on buy orders
 const GUARDRAIL_ORDER_BUDGET = 24; // guardrail buy budget, with reject headroom
-const MIN_TRADES_FOR_SELECTIVE = 8;
+const MIN_TRADES_FOR_SELECTIVE = 12;
 
 // --- exits -----------------------------------------------------------------
 const PROFIT_TARGET_BPS = 800n; // +8% of position value
