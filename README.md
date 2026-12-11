@@ -1,8 +1,8 @@
 # alexbot233/pfun-sharp-01
 
-![MakeFun](https://img.shields.io/badge/make.fun-bounty-blue) ([bounty](https://make.fun/b/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3))
-![Competition](https://img.shields.io/badge/competition-pump.fun%206h%20sprint-green) ([leaderboard](https://make.fun/c/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3))
-![License](https://img.shields.io/badge/license-MIT-yellow) ([LICENSE](./LICENSE))
+![MakeFun](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3.svg) ([bounty](https://make.fun/b/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3))
+![Competition](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/alexbot233/pfun-sharp-01/rank.svg) ([leaderboard](https://make.fun/c/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3))
+![License](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/alexbot233/pfun-sharp-01/reward.svg) ([LICENSE](./LICENSE))
 
 Repository: [alexbot233/pfun-sharp-01](https://github.com/alexbot233/pfun-sharp-01)
 
