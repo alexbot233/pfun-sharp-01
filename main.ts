@@ -174,11 +174,11 @@ const SELECTIVE_RESERVE_FLOOR = 2_000_000_000n; // 2 SOL minimum real reserve
 const REQUIRED_TRIPS = 20; // distinct round trips demanded by the rules
 const BUY_ORDER_BUDGET = 40; // lifetime cap on buy orders
 const GUARDRAIL_ORDER_BUDGET = 24; // guardrail buy budget, with reject headroom
-const MIN_TRADES_FOR_SELECTIVE = 12;
+const MIN_TRADES_FOR_SELECTIVE = 10;
 
 // --- exits -----------------------------------------------------------------
 const PROFIT_TARGET_BPS = 800n; // +8% of position value
-const LOSS_CUT_BPS = 700n; // -7%
+const LOSS_CUT_BPS = 1400n; // -14%
 const TRAIL_TRIGGER_BPS = 800n; // arm the trail after +8%
 const TRAIL_DROP_BPS = 350n; // fire after giving back 3.5% from the peak
 const MAX_LIFETIME_SLOTS = 9000; // time-based exit
@@ -186,7 +186,7 @@ const QUIET_EXIT_SLOTS = 3500; // stale exit
 const ENTRY_SETTLE_SLOTS = 6; // minimum hold before an ordinary sell
 
 // --- order / bookkeeping constants ----------------------------------------
-const SLIPPAGE_BPS = 1200; // both sides
+const SLIPPAGE_BPS = 1600; // both sides
 const FLOW_WINDOW = 500; // rolling flow window in slots
 const PRICE_ONE = 1_000_000_000_000_000_000n; // 1e18 fixed-point price scale
 const GUARDRAIL_CASH_CUSHION = 50_000_000n;
